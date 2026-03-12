@@ -1,0 +1,2 @@
+ALTER TABLE menu_item ADD COLUMN discount TINYINT DEFAULT 0 AFTER is_available;
+ALTER TABLE menu_item ADD COLUMN rating TINYINT DEFAULT -1 AFTER discount;
